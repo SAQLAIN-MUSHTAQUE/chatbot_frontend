@@ -23,11 +23,8 @@ dist-ssr
 *.sln
 *.sw?
 
-# Environment variables
+# Environment variables — never commit secrets
+# Note: Do not use `./.env`; Git ignores paths relative to this file — use `.env`.
 .env
-env
-.env.development
-.env.production
-.env.test
-.env.staging
-.env.local
+.env.*
+!.env.example
